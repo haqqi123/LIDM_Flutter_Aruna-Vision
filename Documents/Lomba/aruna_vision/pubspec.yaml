@@ -1,0 +1,16 @@
+name: aruna_vision
+description: A child-friendly educational flashcard app for early learners.
+publish_to: 'none'
+version: 1.0.0+1
+environment:
+  sdk: '>=2.18.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  camera: ^0.10.0
+  video_player: ^2.6.0
+  shared_preferences: ^2.1.0
+
+flutter:
+  uses-material-design: true
